@@ -10,6 +10,7 @@ This list is mostly curated for tech jobs.
 
 Remote jobs from all over the world
 
+1. AI Gig Scout: [https://aigigscout.com/](https://aigigscout.com/?ref=rogeroba) - Remote AI training, data annotation and AI evaluation gigs from companies like Mercor and micro1.
 1. AuthenticJobs: [https://www.authenticjobs.com/](https://www.authenticjobs.com/?ref=rogeroba)
 1. ClojureJobBoard: [https://www.clojurejobboard.com](https://www.clojurejobboard.com?ref=rogeroba) - Clojure jobs, also got a remote section
 1. FlexJobs: [https://www.flexjobs.com/](https://www.flexjobs.com/?ref=rogeroba)
