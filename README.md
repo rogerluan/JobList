@@ -11,6 +11,7 @@ This list is mostly curated for tech jobs.
 Remote jobs from all over the world
 
 1. AuthenticJobs: [https://www.authenticjobs.com/](https://www.authenticjobs.com/?ref=rogeroba)
+1. CareerBoom: [https://careerboom.ai/](https://careerboom.ai/) - AI job search workspace with global remote job matching, ATS resume builder, and application tracking
 1. ClojureJobBoard: [https://www.clojurejobboard.com](https://www.clojurejobboard.com?ref=rogeroba) - Clojure jobs, also got a remote section
 1. FlexJobs: [https://www.flexjobs.com/](https://www.flexjobs.com/?ref=rogeroba)
 1. GolangProjects: [https://www.golangprojects.com/golang-remote-jobs.html](https://www.golangprojects.com/golang-remote-jobs.html?ref=rogeroba)
