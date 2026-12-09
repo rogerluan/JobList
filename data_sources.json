@@ -100,6 +100,14 @@
       ]
     },
     {
+      "name": "Jaabz",
+      "url": "https://jaabz.com/",
+      "short_description": "Tech jobs with visa sponsorship, relocation, and remote filters",
+      "categories": [
+        "global"
+      ]
+    },
+    {
       "name": "Jobspresso",
       "url": "https://www.jobspresso.co/remote-work/",
       "skip_url_check": true,
