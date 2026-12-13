@@ -28,6 +28,7 @@ Remote jobs from all over the world
 1. Remote.co: [https://remote.co](https://remote.co?ref=rogeroba)
 1. remote4me: [https://remote4me.com/](https://remote4me.com/?ref=rogeroba) - An aggregator for remote jobs in tech and non-tech
 1. RemoteOK: [https://www.remoteok.io/](https://www.remoteok.io/?ref=rogeroba)
+1. remoteYes: [https://remoteyes.io/](https://remoteyes.io/) - Remote jobs with location and role filters, an AI job-search assistant, and original posting links
 1. Remotive: [https://remotive.com](https://remotive.com?ref=rogeroba)
 1. Strider: [https://www.onstrider.com/job-seekers](https://www.onstrider.com/job-seekers?ref=rogeroba)
 1. Upwork: [https://www.upwork.com/](https://www.upwork.com/?ref=rogeroba)
