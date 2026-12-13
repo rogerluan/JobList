@@ -14,7 +14,6 @@ Remote jobs from all over the world
 1. ClojureJobBoard: [https://www.clojurejobboard.com](https://www.clojurejobboard.com?ref=rogeroba) - Clojure jobs, also got a remote section
 1. FlexJobs: [https://www.flexjobs.com/](https://www.flexjobs.com/?ref=rogeroba)
 1. GolangProjects: [https://www.golangprojects.com/golang-remote-jobs.html](https://www.golangprojects.com/golang-remote-jobs.html?ref=rogeroba)
-1. HeyRole: [https://heyrole.ai/](https://heyrole.ai/) - Remote jobs with location and role filters, an AI job-search assistant, and original posting links
 1. Himalayas: [https://himalayas.app](https://himalayas.app?ref=rogeroba)
 1. HNHiring: [http://hnhiring.me/](http://hnhiring.me/?ref=rogeroba)
 1. Honeypot: [https://www.honeypot.io/](https://www.honeypot.io/?ref=rogeroba)
@@ -29,6 +28,7 @@ Remote jobs from all over the world
 1. Remote.co: [https://remote.co](https://remote.co?ref=rogeroba)
 1. remote4me: [https://remote4me.com/](https://remote4me.com/?ref=rogeroba) - An aggregator for remote jobs in tech and non-tech
 1. RemoteOK: [https://www.remoteok.io/](https://www.remoteok.io/?ref=rogeroba)
+1. remoteYes: [https://remoteyes.io/](https://remoteyes.io/) - Remote jobs with location and role filters, an AI job-search assistant, and original posting links
 1. Remotive: [https://remotive.com](https://remotive.com?ref=rogeroba)
 1. Strider: [https://www.onstrider.com/job-seekers](https://www.onstrider.com/job-seekers?ref=rogeroba)
 1. Upwork: [https://www.upwork.com/](https://www.upwork.com/?ref=rogeroba)
