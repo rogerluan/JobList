@@ -17,6 +17,14 @@
       ]
     },
     {
+      "name": "Jobpup",
+      "url": "https://jobpup.com",
+      "short_description": "Sorted by profession, from nurses and lawyers to engineers and writers",
+      "categories": [
+        "global"
+      ]
+    },
+    {
       "name": "Himalayas",
       "url": "https://himalayas.app",
       "skip_url_check": true,
