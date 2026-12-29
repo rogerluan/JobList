@@ -369,6 +369,11 @@
   ],
   "tools": [
     {
+      "name": "Second Summit application-funnel diagnostic",
+      "url": "https://secondsummit.ai/tools/application-funnel-diagnostic/",
+      "description": "Calculate the interview rate for applications with known outcomes and track unanswered applications separately"
+    },
+    {
       "name": "AutoApply.Jobs",
       "url": "https://autoapply.jobs/",
       "skip_url_check": true,
