@@ -388,6 +388,11 @@
       "name": "ApplicantAI",
       "url": "https://applicantai.com",
       "description": "Use AI to screen thousands of applicants in seconds"
+    },
+    {
+      "name": "DuoSalto Job Offer Calculator",
+      "url": "https://duosalto.com/tools/net-pay",
+      "description": "Estimate what a job offer leaves you after the transfer cost and taxes you enter. Choose a country in Latin America or the Caribbean to convert it at your own exchange rate. Not tax advice."
     }
   ],
   "categories": [
